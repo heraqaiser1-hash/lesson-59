@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+.welcome{
+    font-size: 40px;
+    padding: 20px;
+
+}
+.section{
+    padding: 50px 80px;
+
+
+}
+.dark{
+    background-color: cadetblue;
+    color: black;
+
+}
+.pdiv{
+    background-image: url('OIP.jpg');
+    min-height: 300px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+.text{
+    position:absolute;
+    top: 100px;
+    width: 100%;
+    font-size: 27px;
+    color: gold;
+}
+@media(max-width:568px){
+    .pdiv{
+        background-attachment:scroll;
+    }
+}
